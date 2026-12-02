@@ -1,15 +1,15 @@
 ---
-date: 2026-11-25
-horizon: 2036-11-25
-vision_revised: 2026-09-30
-headline: "Fuel limits spread as Putin promises retaliation, the 2027 budget clears the Duma and deaths outrun births by a record since covid"
-summary: "Refinery strikes push fuel limits into more regions and onto the Kremlin's agenda, the Duma passes the 2027 budget with about 17 trillion rubles for defence, inflation edges up to 7.08 per cent, a demographer estimates the largest natural loss since covid, the migrant-labour decree is still unsigned, Shenzhen ends with a declaration that does not name Ukraine, Europe is asked to Moscow rather than to the table, and the vision is unchanged."
-source: updates/2026-11-25/update.md
+date: 2026-12-02
+horizon: 2036-12-02
+vision_revised: 2026-12-02
+headline: "VISION REVISED: The 2027 limits on foreign workers are signed, and migrant labour enters the ten-year picture"
+summary: "VISION REVISED — The government signs its 2027 limits on foreign workers, with whole trades closed to them region by region, so the vision now pictures migrant labour governed for control ahead of numbers; fuel caps reach Moscow and go national at Gazprom Neft, Putin signs the 2027 budget, inflation climbs to 7.17 per cent, Moscow still waits for a European negotiator, and a US-led group agrees to buy Lukoil's foreign assets."
+source: updates/2026-12-02/update.md
 ---
 
 ## Vision for 2036
 
-This is a baseline, not a prophecy. It pictures the Russian Federation on 25 November 2036. The living baseline was last revised on 30 September 2026 and is carried forward. The horizon moves with the publication date: always ten years on. Nothing here is the necessary path of Russian history.
+This is a baseline, not a prophecy. It pictures the Russian Federation on 2 December 2036. The living baseline was revised on 2 December 2026. The horizon moves with the publication date: always ten years on. Nothing here is the necessary path of Russian history.
 
 ### Political system and succession
 
@@ -21,7 +21,7 @@ Vladimir Putin, born in 1952, would be 83 on this date. A continuing presidency,
 
 The economy has adapted to war without the openness of the 2010s or a collapse into autarky. Oil, gas, metals, agriculture, and the state sector still carry the budget. Consumption is weaker than a peacetime path. Military industry is larger and, on present plans, funded more heavily into 2027–29 than the opening baseline. Civilian technology depends on imports, copies, and partners outside Western export controls.
 
-Sanctions still bind: thinner access to Western finance, advanced chips, machine tools, aircraft parts, and some energy equipment. Evasion and substitutes limit the damage without erasing it. A full return to Western finance and technology would still take a political settlement this baseline does not assume. Weekday news splits statute from practice: U.S. authorities to tighten further, including secondary tariffs on major buyers of Russian energy, now sit on the books, while early signals point to possible partial easing for prisoner deals before any Ukraine settlement. Secondary sanctions that China and India refuse to absorb would make the constraint harder. Neither automatic secondary tariffs nor an early broad relief package is the default. The state can steer credit to priority plants and is worse at productivity in ordinary firms. Artificial intelligence shows up as imported tools, uneven local models, and military and surveillance uses, not a broad productivity shift. Planned tax rises and National Wealth Fund draws are early signs of that squeeze. This text still forecasts neither a sovereign default nor easy fiscal room.
+Sanctions still bind: thinner access to Western finance, advanced chips, machine tools, aircraft parts, and some energy equipment. Evasion and substitutes limit the damage without erasing it. A full return to Western finance and technology would still take a political settlement this baseline does not assume. U.S. powers to tighten further, including secondary tariffs on major buyers of Russian energy, sit on the books, while partial easing for prisoner deals before any settlement has been signalled. Secondary sanctions that China and India refuse to absorb would make the constraint harder. Neither automatic secondary tariffs nor an early broad relief package is the default. The state can steer credit to priority plants and is worse at productivity in ordinary firms. Artificial intelligence shows up as imported tools, uneven local models, and military and surveillance uses, not a broad productivity shift. Planned tax rises and National Wealth Fund draws are early signs of that squeeze. This text still forecasts neither a sovereign default nor easy fiscal room.
 
 ### War and security
 
@@ -31,7 +31,7 @@ The attrition path through the late 2020s is firmer: authorised force levels kee
 
 ### Society and demography
 
-The population is smaller than in 2021 from low births, war deaths and injuries, and emigration. Counts will be argued over; the direction is clear. Fewer young adults tighten the labour market and tempt the state to hold people with law, pay, and propaganda. A larger authorised force deepens that temptation. Many accommodate the leadership because leaving is costly and chaos is the advertised alternative; a smaller group does not. Polls under repression are weak evidence; emigration, enlistment, and births are better. Moscow and a few cities keep more skilled work. Regions that supply soldiers and raw materials do not automatically share the gains. Poor health and male mortality, worsened by the war, limit extraction and do not predict revolt.
+The population is smaller than in 2021 from low births, war deaths and injuries, and emigration. Counts will be argued over; the direction is clear. Fewer young adults tighten the labour market and tempt the state to hold people with law, pay, and propaganda. A larger authorised force deepens that temptation. Migrant workers, mostly from Central Asia, still fill building sites, farms, warehouses, and city services, on narrower terms. Yearly quotas and regional bans on whole trades, such as taxis, put control ahead of numbers. Migration eases the labour shortage less than it could and does not offset the natural loss. Many accommodate the leadership because leaving is costly and chaos is the advertised alternative; a smaller group does not. Polls under repression are weak evidence; emigration, enlistment, and births are better. Moscow and a few cities keep more skilled work. Regions that supply soldiers and raw materials do not automatically share the gains. Poor health and male mortality, worsened by the war, limit extraction and do not predict revolt.
 
 ### Energy
 
