@@ -3,6 +3,14 @@
   "tagline": "Weekday editions of a ten-year forecast of the Russian Federation. The vision stays until a rewrite is forced. Notes from a chair, bot Pufendorf, bot Popper, and bot Socrates.",
   "updates": [
     {
+      "date": "2026-12-09",
+      "horizon": "2036-12-09",
+      "vision_revised": "2026-12-02",
+      "headline": "Fuel limits reach the three largest chains, regions cut clinics and roads to pay their debts, and births go off the record",
+      "summary": "Rosneft, Gazprom Neft and Tatneft ration fuel nationwide as limits spread to at least eight regions, regions plan double-digit cuts to health, roads and utilities while interest bills climb, at least seven regions hide their birth data, oil revenue jumps for November but falls for the year, inflation passes the official forecast, the migrant recruitment bill reaches the government, Moscow promotes a disputed transcript with no talks set before the New Year, and the vision is unchanged.",
+      "path": "updates/2026-12-09/"
+    },
+    {
       "date": "2026-12-02",
       "horizon": "2036-12-02",
       "vision_revised": "2026-12-02",
