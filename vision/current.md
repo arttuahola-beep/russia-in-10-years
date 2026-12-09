@@ -1,15 +1,15 @@
 ---
-date: 2026-12-02
-horizon: 2036-12-02
+date: 2026-12-09
+horizon: 2036-12-09
 vision_revised: 2026-12-02
-headline: "VISION REVISED: The 2027 limits on foreign workers are signed, and migrant labour enters the ten-year picture"
-summary: "VISION REVISED — The government signs its 2027 limits on foreign workers, with whole trades closed to them region by region, so the vision now pictures migrant labour governed for control ahead of numbers; fuel caps reach Moscow and go national at Gazprom Neft, Putin signs the 2027 budget, inflation climbs to 7.17 per cent, Moscow still waits for a European negotiator, and a US-led group agrees to buy Lukoil's foreign assets."
-source: updates/2026-12-02/update.md
+headline: "Fuel limits reach the three largest chains, regions cut clinics and roads to pay their debts, and births go off the record"
+summary: "Rosneft, Gazprom Neft and Tatneft ration fuel nationwide as limits spread to at least eight regions, regions plan double-digit cuts to health, roads and utilities while interest bills climb, at least seven regions hide their birth data, oil revenue jumps for November but falls for the year, inflation passes the official forecast, the migrant recruitment bill reaches the government, Moscow promotes a disputed transcript with no talks set before the New Year, and the vision is unchanged."
+source: updates/2026-12-09/update.md
 ---
 
 ## Vision for 2036
 
-This is a baseline, not a prophecy. It pictures the Russian Federation on 2 December 2036. The living baseline was revised on 2 December 2026. The horizon moves with the publication date: always ten years on. Nothing here is the necessary path of Russian history.
+This is a baseline, not a prophecy. It pictures the Russian Federation on 9 December 2036. The living baseline, last revised on 2 December 2026, is carried forward. The horizon moves with the publication date: always ten years on. Nothing here is the necessary path of Russian history.
 
 ### Political system and succession
 
