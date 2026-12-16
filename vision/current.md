@@ -1,15 +1,15 @@
 ---
-date: 2026-12-09
-horizon: 2036-12-09
+date: 2026-12-16
+horizon: 2036-12-16
 vision_revised: 2026-12-02
-headline: "Fuel limits reach the three largest chains, regions cut clinics and roads to pay their debts, and births go off the record"
-summary: "Rosneft, Gazprom Neft and Tatneft ration fuel nationwide as limits spread to at least eight regions, regions plan double-digit cuts to health, roads and utilities while interest bills climb, at least seven regions hide their birth data, oil revenue jumps for November but falls for the year, inflation passes the official forecast, the migrant recruitment bill reaches the government, Moscow promotes a disputed transcript with no talks set before the New Year, and the vision is unchanged."
-source: updates/2026-12-09/update.md
+headline: "Refining falls to a post-Soviet low, regions pay for the war before clinics, and the EU puts its sanctions on a three-year clock"
+summary: "The IEA puts Russian refining at its lowest since the Soviet collapse as petrol prices jump, regional defence spending nearly triples while social spending trails inflation, the EU agrees a 22nd sanctions package with renewal every three years, oil export revenue falls with Urals, inflation reaches 7.5 per cent before the central bank meets, Putin promises Donetsk and Kaliningrad while talks wait for 2027, and the vision is unchanged."
+source: updates/2026-12-16/update.md
 ---
 
 ## Vision for 2036
 
-This is a baseline, not a prophecy. It pictures the Russian Federation on 9 December 2036. The living baseline, last revised on 2 December 2026, is carried forward. The horizon moves with the publication date: always ten years on. Nothing here is the necessary path of Russian history.
+This is a baseline, not a prophecy. It pictures the Russian Federation on 16 December 2036. The living baseline, last revised on 2 December 2026, is carried forward. The horizon moves with the publication date: always ten years on. Nothing here is the necessary path of Russian history.
 
 ### Political system and succession
 
