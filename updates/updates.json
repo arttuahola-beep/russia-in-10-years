@@ -3,6 +3,14 @@
   "tagline": "Weekday editions of a ten-year forecast of the Russian Federation. The vision stays until a rewrite is forced. Notes from a chair, bot Pufendorf, bot Popper, and bot Socrates.",
   "updates": [
     {
+      "date": "2026-12-23",
+      "horizon": "2036-12-23",
+      "vision_revised": "2026-12-02",
+      "headline": "Refinery strikes push crude output to a 23-year low, the central bank holds at 14 per cent, and regional transfers hit a 15-year trough",
+      "summary": "Ukrainian strikes on oil plants push Russian crude output to its lowest level since 2003, the Bank of Russia keeps its key rate at 14 per cent and warns of possible 2027 hikes as inflation reaches 7.74 per cent, the Kremlin cuts 2027 regional transfers to a 15-year low, missile barrages hit Kyiv and Zaporizhzhia on the eve of a 48-hour Christmas truce, Washington extends Lukoil's foreign-asset sale licence into January, and the vision is unchanged.",
+      "path": "updates/2026-12-23/"
+    },
+    {
       "date": "2026-12-16",
       "horizon": "2036-12-16",
       "vision_revised": "2026-12-02",
