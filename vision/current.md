@@ -1,15 +1,15 @@
 ---
-date: 2026-12-16
-horizon: 2036-12-16
+date: 2026-12-23
+horizon: 2036-12-23
 vision_revised: 2026-12-02
-headline: "Refining falls to a post-Soviet low, regions pay for the war before clinics, and the EU puts its sanctions on a three-year clock"
-summary: "The IEA puts Russian refining at its lowest since the Soviet collapse as petrol prices jump, regional defence spending nearly triples while social spending trails inflation, the EU agrees a 22nd sanctions package with renewal every three years, oil export revenue falls with Urals, inflation reaches 7.5 per cent before the central bank meets, Putin promises Donetsk and Kaliningrad while talks wait for 2027, and the vision is unchanged."
-source: updates/2026-12-16/update.md
+headline: "Refinery strikes push crude output to a 23-year low, the central bank holds at 14 per cent, and regional transfers hit a 15-year trough"
+summary: "Ukrainian strikes on oil plants push Russian crude output to its lowest level since 2003, the Bank of Russia keeps its key rate at 14 per cent and warns of possible 2027 hikes as inflation reaches 7.74 per cent, the Kremlin cuts 2027 regional transfers to a 15-year low, missile barrages hit Kyiv and Zaporizhzhia on the eve of a 48-hour Christmas truce, Washington extends Lukoil's foreign-asset sale licence into January, and the vision is unchanged."
+source: updates/2026-12-23/update.md
 ---
 
 ## Vision for 2036
 
-This is a baseline, not a prophecy. It pictures the Russian Federation on 16 December 2036. The living baseline, last revised on 2 December 2026, is carried forward. The horizon moves with the publication date: always ten years on. Nothing here is the necessary path of Russian history.
+This is a baseline, not a prophecy. It pictures the Russian Federation on 23 December 2036. The living baseline, last revised on 2 December 2026, is carried forward. The horizon moves with the publication date: always ten years on. Nothing here is the necessary path of Russian history.
 
 ### Political system and succession
 
