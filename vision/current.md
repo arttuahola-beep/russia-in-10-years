@@ -1,15 +1,15 @@
 ---
-date: 2026-12-23
-horizon: 2036-12-23
+date: 2026-12-30
+horizon: 2036-12-30
 vision_revised: 2026-12-02
-headline: "Refinery strikes push crude output to a 23-year low, the central bank holds at 14 per cent, and regional transfers hit a 15-year trough"
-summary: "Ukrainian strikes on oil plants push Russian crude output to its lowest level since 2003, the Bank of Russia keeps its key rate at 14 per cent and warns of possible 2027 hikes as inflation reaches 7.74 per cent, the Kremlin cuts 2027 regional transfers to a 15-year low, missile barrages hit Kyiv and Zaporizhzhia on the eve of a 48-hour Christmas truce, Washington extends Lukoil's foreign-asset sale licence into January, and the vision is unchanged."
-source: updates/2026-12-23/update.md
+headline: "Oil revenue sinks to a six-year low, Putin orders officials to reverse falling births, and the Kremlin admits a stray missile entered Finland"
+summary: "Russia's oil and gas revenue heads for its lowest level since 2020 despite higher world prices, the Finance Ministry weighs cutting fuel subsidies as petrol runs short at many stations, the economy nears stagnation while inflation passes 7.8 per cent, Putin makes ministers, the central bank and governors answerable for births in 2027, he admits a Russian missile entered Finnish airspace, the holiday truces stay short while a 1,400-prisoner exchange goes ahead, and the vision is unchanged."
+source: updates/2026-12-30/update.md
 ---
 
 ## Vision for 2036
 
-This is a baseline, not a prophecy. It pictures the Russian Federation on 23 December 2036. The living baseline, last revised on 2 December 2026, is carried forward. The horizon moves with the publication date: always ten years on. Nothing here is the necessary path of Russian history.
+This is a baseline, not a prophecy. It pictures the Russian Federation on 30 December 2036. The living baseline, last revised on 2 December 2026, is carried forward. The horizon moves with the publication date: always ten years on. Nothing here is the necessary path of Russian history.
 
 ### Political system and succession
 
