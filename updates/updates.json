@@ -3,6 +3,14 @@
   "tagline": "Weekday editions of a ten-year forecast of the Russian Federation. The vision stays until a rewrite is forced. Notes from a chair, bot Pufendorf, bot Popper, and bot Socrates.",
   "updates": [
     {
+      "date": "2026-12-30",
+      "horizon": "2036-12-30",
+      "vision_revised": "2026-12-02",
+      "headline": "Oil revenue sinks to a six-year low, Putin orders officials to reverse falling births, and the Kremlin admits a stray missile entered Finland",
+      "summary": "Russia's oil and gas revenue heads for its lowest level since 2020 despite higher world prices, the Finance Ministry weighs cutting fuel subsidies as petrol runs short at many stations, the economy nears stagnation while inflation passes 7.8 per cent, Putin makes ministers, the central bank and governors answerable for births in 2027, he admits a Russian missile entered Finnish airspace, the holiday truces stay short while a 1,400-prisoner exchange goes ahead, and the vision is unchanged.",
+      "path": "updates/2026-12-30/"
+    },
+    {
       "date": "2026-12-23",
       "horizon": "2036-12-23",
       "vision_revised": "2026-12-02",
